@@ -9,3 +9,6 @@ From the repository root, run a generator example with
 `python -m data_generation_module.examples.example_generate`.
 Run an experiment with `python -m scripts.<group>.<module>`; each figure
 pipeline has its own `scripts/figures/<experiment>/` directory.
+
+The [PRE Figures 4-6 results index](data/results/README_PRE_figures_4_6.md)
+lists the archived CSVs and how to check the numerical summaries.
